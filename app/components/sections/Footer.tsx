@@ -73,9 +73,20 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-steel-200">
-        <p className="mx-auto max-w-7xl px-4 py-6 text-sm text-steel-600 sm:px-6 lg:px-8">
-          © {year} Ceylon Air Duct Pvt Ltd. All rights reserved.
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 text-sm text-steel-600 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+          <p>© {year} Ceylon Air Duct Pvt Ltd. All rights reserved.</p>
+          <p>
+            Powered by{" "}
+            <a
+              href="https://synapsedigital.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-ink transition-colors hover:text-brand-strong"
+            >
+              Synapse Digital (Pvt) Ltd
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
